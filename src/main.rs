@@ -8,7 +8,7 @@ use warp::Filter;
 async fn main() {
     let args: Vec<String> = env::args().collect();
     
-    // I'm a teapot version check
+    // Teapot? Teapot!
     if args.len() > 1 && args[1] == "--version" {
         println!("I'm a teapot v98.1.4");
         println!("Copystraight - imalittleteapot license - ImATeapotDev");
