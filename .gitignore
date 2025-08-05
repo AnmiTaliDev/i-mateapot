@@ -1,0 +1,17 @@
+# I'm a teapot 
+/target/
+Cargo.lock
+
+# Short and stout
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ☕
+.DS_Store
+Thumbs.db
+
+# I'm a little teapot
+.env
+.env.local
