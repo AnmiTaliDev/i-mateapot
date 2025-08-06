@@ -11,7 +11,7 @@ async fn main() {
     // Teapot? Teapot!
     if args.len() > 1 && args[1] == "--version" {
         println!("I'm a teapot v98.1.4");
-        println!("Copystraight - imalittleteapot license - ImATeapotDev");
+        println!("Copystraight - IALTPL 1998.01.04 (I'm a little teapot Public License, April 1, 1998) - ImATeapotDev");
         return;
     }
 
